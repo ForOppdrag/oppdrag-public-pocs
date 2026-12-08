@@ -1,10 +1,12 @@
-# Oppdrag public POCs
+# Oppdrag.tech — Public engineering proofs of concept
 
 [![validate-pocs](https://github.com/ForOppdrag/oppdrag-public-pocs/actions/workflows/validate.yml/badge.svg)](https://github.com/ForOppdrag/oppdrag-public-pocs/actions/workflows/validate.yml)
 
 Maquettes publiques, volontairement simples, qui accompagnent la page **Build in Public** d'Oppdrag.Tech.
 
 Chaque POC est un script en Python standard (aucune dépendance), appliqué à des données synthétiques, qui génère son propre rapport. Ce sont des illustrations de méthode à petite échelle : aucun ne reproduit une chaîne de production, et ce README décrit exactement ce que fait chaque script, limites comprises.
+
+**English summary:** Small reproducible Python experiments with synthetic data, covering lexical document retrieval, event aggregation and rule-based configuration checks. These are teaching and engineering demonstrations, not production benchmarks or evaluations of Mnemo.
 
 ## POCs publiés
 
@@ -39,6 +41,13 @@ Les rapports sont régénérés dans chaque dossier `reports/`.
 - Données synthétiques uniquement.
 - Aucun secret, token, identifiant cloud ou donnée client.
 - Le POC cyber n'effectue aucun scan : il audite un fichier JSON fictif.
+
+## Reproductibilité et contribution
+
+Pour comparer des résultats, conserver le SHA du commit, la version de Python et le jeu de données utilisé. Les rapports générés doivent être interprétés selon les limites décrites dans le tableau ci-dessus.
+
+- [Guide de contribution](CONTRIBUTING.md)
+- [Politique de sécurité](SECURITY.md)
 
 ## Liens
 
