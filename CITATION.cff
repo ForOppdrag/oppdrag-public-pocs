@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and identify the exact commit used."
+title: "Oppdrag.tech — Public engineering proofs of concept"
+type: software
+authors:
+  - name: "Oppdrag.tech"
+abstract: "Small reproducible Python demonstrations of lexical retrieval, event aggregation and rule-based configuration checks on synthetic data."
+repository-code: "https://github.com/ForOppdrag/oppdrag-public-pocs"
+url: "https://oppdrag.tech/"
+license: MIT
